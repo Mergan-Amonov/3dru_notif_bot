@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1001,
+    "text": "<p>Sizning <strong>Modern Chair</strong> modelingiz moderatsiyadan o'tdi.</p>",
+    "color": "#4CAF50"
+  },
+  {
+    "id": 1002,
+    "text": "<p>Sizning <strong>Office Desk</strong> modelingiz sotildi. Narx: 250 rubl.</p>",
+    "color": "#2196F3"
+  },
+  {
+    "id": 1003,
+    "text": "<p>Yangi izoh qoldirildi: <em>Ajoyib model!</em></p>",
+    "color": "#FF9800"
+  }
+]

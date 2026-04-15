@@ -1,0 +1,17 @@
+# Credentials — NEVER commit
+.env
+tokens.json
+
+# Runtime files
+seen_ids.db
+bot.log
+bot.log.*
+bot.lock
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
